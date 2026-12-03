@@ -1,0 +1,41 @@
+GMP 6.3.0
+groups 1155 4199 667 1147 1763 2491 3599 4757 73 79 83 89 97  bytes 161592 build_ms 5.94714
+bits 64 n 10000
+method 0 rep 0 ms 84.0827 mismatches 0 tests 0 blocks 0
+method 1 rep 0 ms 96.7816 mismatches 0 tests 53122 blocks 0
+method 2 rep 0 ms 77.1988 mismatches 0 tests 53122 blocks 10468
+method 1 rep 1 ms 102.289 mismatches 0 tests 53122 blocks 0
+method 2 rep 1 ms 78.241 mismatches 0 tests 53122 blocks 10468
+method 0 rep 1 ms 82.8983 mismatches 0 tests 0 blocks 0
+method 2 rep 2 ms 75.2553 mismatches 0 tests 53122 blocks 10468
+method 0 rep 2 ms 82.3494 mismatches 0 tests 0 blocks 0
+method 1 rep 2 ms 96.2378 mismatches 0 tests 53122 blocks 0
+median 0 82.8983
+median 1 96.7816
+median 2 77.1988
+bits 256 n 1000
+method 0 rep 0 ms 191.055 mismatches 0 tests 0 blocks 0
+method 1 rep 0 ms 249.952 mismatches 0 tests 20484 blocks 0
+method 2 rep 0 ms 238.748 mismatches 0 tests 20484 blocks 1847
+method 1 rep 1 ms 248.037 mismatches 0 tests 20484 blocks 0
+method 2 rep 1 ms 236.921 mismatches 0 tests 20484 blocks 1847
+method 0 rep 1 ms 184.838 mismatches 0 tests 0 blocks 0
+method 2 rep 2 ms 227.31 mismatches 0 tests 20484 blocks 1847
+method 0 rep 2 ms 171.392 mismatches 0 tests 0 blocks 0
+method 1 rep 2 ms 238.619 mismatches 0 tests 20484 blocks 0
+median 0 184.838
+median 1 248.037
+median 2 236.921
+bits 1024 n 100
+method 0 rep 0 ms 1233.71 mismatches 0 tests 0 blocks 0
+method 1 rep 0 ms 1974.33 mismatches 0 tests 9106 blocks 0
+method 2 rep 0 ms 2029.51 mismatches 0 tests 9106 blocks 645
+method 1 rep 1 ms 2069.31 mismatches 0 tests 9106 blocks 0
+method 2 rep 1 ms 2069.34 mismatches 0 tests 9106 blocks 645
+method 0 rep 1 ms 1288.42 mismatches 0 tests 0 blocks 0
+method 2 rep 2 ms 2043.56 mismatches 0 tests 9106 blocks 645
+method 0 rep 2 ms 1278.5 mismatches 0 tests 0 blocks 0
+method 1 rep 2 ms 1959.97 mismatches 0 tests 9106 blocks 0
+median 0 1278.5
+median 1 1974.33
+median 2 2043.56

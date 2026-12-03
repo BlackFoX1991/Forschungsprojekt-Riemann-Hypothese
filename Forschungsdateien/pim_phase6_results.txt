@@ -1,0 +1,19 @@
+NumPy 2.3.5 limit 30000500 observations 1193280 max gap 210
+alpha=0.825000000 threshold=0.212121212 min_thinning=0.302818733
+Range 10000000..20000000: 606028 gaps
+known 7          logloss=2.181265654 delta=+0.000000000 better_blocks=0/10 block_range=[+0.000000000,+0.000000000]
+hidden 11        logloss=2.180744344 delta=-0.000521310 better_blocks=10/10 block_range=[-0.000626886,-0.000382869]
+known 11         logloss=2.069570417 delta=-0.111695237 better_blocks=10/10 block_range=[-0.112140387,-0.111341578]
+hidden 11,13     logloss=2.180457200 delta=-0.000808454 better_blocks=10/10 block_range=[-0.000985375,-0.000600823]
+known 13         logloss=1.974165986 delta=-0.207099668 better_blocks=10/10 block_range=[-0.207967199,-0.206407469]
+First candidate accuracy: known7 and hidden11,13 0.255861115; known13 0.310152336
+hidden-vs-known13 delta +0.206291214
+Range 20000000..30000000: 587252 gaps
+known 7          logloss=2.217811063 delta=+0.000000000 better_blocks=0/10 block_range=[+0.000000000,+0.000000000]
+hidden 11        logloss=2.217314212 delta=-0.000496850 better_blocks=10/10 block_range=[-0.000683541,-0.000329956]
+known 11         logloss=2.106744877 delta=-0.111066186 better_blocks=10/10 block_range=[-0.111267726,-0.110889929]
+hidden 11,13     logloss=2.217001129 delta=-0.000809933 better_blocks=10/10 block_range=[-0.000945435,-0.000619571]
+known 13         logloss=2.011943957 delta=-0.205867106 better_blocks=10/10 block_range=[-0.206257984,-0.205516659]
+First candidate accuracy: known7 and hidden11,13 0.248012778; known13 0.300770368
+hidden-vs-known13 delta +0.205057173
+Elapsed seconds 1.8626791270000922

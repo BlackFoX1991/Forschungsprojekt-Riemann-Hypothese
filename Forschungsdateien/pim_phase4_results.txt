@@ -1,0 +1,26 @@
+GMP 6.3.0 block=512 reps=25
+init_ms=2.884
+bits=64 train=32 test=2000 calibration_ms=2.11519 composite_ns=396.723 stage_ns=1062.66,1442.44,3155.06,7241.5,19335.9,
+GMP ms=15.1395 range=15.0039,15.8365 tests=0 blocks=0 stages=0,0,0,0,0, mismatches=0
+97 ms=15.6891 range=15.4161,16.3239 tests=10505 blocks=2000 stages=2000,0,0,0,0, mismatches=0
+997 ms=16.9058 range=16.5605,17.3712 tests=7056 blocks=2000 stages=2000,2000,0,0,0, mismatches=0
+4093 ms=23.4842 range=22.3984,23.6619 tests=5880 blocks=2000 stages=2000,2000,2000,0,0, mismatches=0
+16381 ms=35.7908 range=35.3171,37.2966 tests=5028 blocks=2000 stages=2000,2000,2000,2000,0, mismatches=0
+65521 ms=72.7077 range=72.3725,76.1511 tests=4403 blocks=2000 stages=2000,2000,2000,2000,2000, mismatches=0
+adaptive ms=15.4596 range=15.2605,15.4833 tests=10505 blocks=2000 stages=2000,0,0,0,0, mismatches=0
+bits=256 train=32 test=300 calibration_ms=7.51495 composite_ns=9935.59 stage_ns=991.719,1593.66,3996.84,11591.1,38525.8,
+GMP ms=58.9898 range=58.7237,59.1474 tests=0 blocks=0 stages=0,0,0,0,0, mismatches=0
+97 ms=73.4427 range=73.3342,77.307 tests=6530 blocks=304 stages=304,0,0,0,0, mismatches=0
+997 ms=65.1461 range=62.9086,65.2908 tests=4419 blocks=304 stages=304,304,0,0,0, mismatches=0
+4093 ms=56.6686 range=56.3463,57.1799 tests=3648 blocks=304 stages=304,304,304,0,0, mismatches=0
+16381 ms=55.7646 range=54.2785,57.2821 tests=3129 blocks=304 stages=304,304,304,304,0, mismatches=0
+65521 ms=64.2849 range=64.0414,79.9103 tests=2754 blocks=304 stages=304,304,304,304,304, mismatches=0
+adaptive ms=54.3923 range=54.1837,56.6105 tests=3129 blocks=304 stages=304,304,304,304,0, mismatches=0
+bits=1024 train=32 test=40 calibration_ms=138.986 composite_ns=323583 stage_ns=6017.97,2100.31,5493,20424.9,63717.6,
+GMP ms=352.047 range=342.601,358.29 tests=0 blocks=0 stages=0,0,0,0,0, mismatches=0
+97 ms=511.027 range=482.2,535.752 tests=2052 blocks=42 stages=42,0,0,0,0, mismatches=0
+997 ms=489.851 range=489.114,529.156 tests=1420 blocks=42 stages=42,42,0,0,0, mismatches=0
+4093 ms=416.135 range=410.624,416.838 tests=1195 blocks=42 stages=42,42,42,0,0, mismatches=0
+16381 ms=367.843 range=362.3,430.699 tests=1033 blocks=42 stages=42,42,42,42,0, mismatches=0
+65521 ms=350.793 range=323.7,371.084 tests=896 blocks=42 stages=42,42,42,42,42, mismatches=0
+adaptive ms=341.53 range=334.702,347.777 tests=896 blocks=42 stages=42,42,42,42,42, mismatches=0

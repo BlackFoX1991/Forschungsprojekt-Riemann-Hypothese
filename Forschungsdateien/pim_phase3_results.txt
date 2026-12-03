@@ -1,0 +1,19 @@
+GMP 6.3.0 unsigned long bits 64
+bits=64 n=1000
+packed997/128 ms=8.7893 tests=3658 bigmods=24024 blocks=1001 mismatches=0 groups=24
+packed4093/256 ms=12.5714 tests=3007 bigmods=100000 blocks=1000 mismatches=0 groups=100
+packed8191/512 ms=17.3176 tests=2774 bigmods=199000 blocks=1000 mismatches=0 groups=199
+direct4093/256 ms=16.4361 tests=3007 bigmods=563000 blocks=1000 mismatches=0 groups=100
+GMP ms=7.78588 tests=0 bigmods=0 blocks=0 mismatches=0 groups=1
+bits=256 n=300
+packed997/128 ms=61.7414 tests=4272 bigmods=9264 blocks=386 mismatches=0 groups=24
+packed4093/256 ms=54.0926 tests=3563 bigmods=31900 blocks=319 mismatches=0 groups=100
+packed8191/512 ms=58.3248 tests=3289 bigmods=59700 blocks=300 mismatches=0 groups=199
+direct4093/256 ms=57.5648 tests=3563 bigmods=179597 blocks=319 mismatches=0 groups=100
+GMP ms=56.158 tests=0 bigmods=0 blocks=0 mismatches=0 groups=1
+bits=1024 n=32
+packed997/128 ms=677.544 tests=2118 bigmods=2856 blocks=119 mismatches=0 groups=24
+packed4093/256 ms=569.054 tests=1742 bigmods=7100 blocks=71 mismatches=0 groups=100
+packed8191/512 ms=574.106 tests=1597 bigmods=9552 blocks=48 mismatches=0 groups=199
+direct4093/256 ms=581.599 tests=1742 bigmods=39973 blocks=71 mismatches=0 groups=100
+GMP ms=420.023 tests=0 bigmods=0 blocks=0 mismatches=0 groups=1
